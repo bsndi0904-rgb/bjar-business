@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b13">
+  <meta name="description" content="BJAR BUSINESS brings practical tools for inventory, sales, purchases, customers and everyday business management.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BJAR BUSINESS — Run your business with clarity">
+  <meta property="og:description" content="Practical business management tools for Android and Windows.">
+  <title>BJAR BUSINESS — Run your business with clarity</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="BJAR BUSINESS home" data-i18n-aria="brandHome">
+        <img src="assets/brand-mark.svg" width="38" height="38" alt="">
+        <span class="brand-copy"><strong>BJAR</strong><small>BUSINESS</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only" data-i18n="menu">Open navigation menu</span><span class="menu-lines" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation" data-i18n-aria="mainNavLabel">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#download" data-i18n="navDownload">Download</a>
+        <a href="#pro" data-i18n="navPro">PRO</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#support" data-i18n="navSupport">Support</a>
+        <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
+      </nav>
+      <div class="header-actions">
+        <label class="sr-only" for="language-select" data-i18n="languageLabel">Choose language</label>
+        <select id="language-select" class="language-select" aria-label="Choose language">
+          <option value="en">English</option>
+          <option value="ar">العربية</option>
+          <option value="badini" data-i18n="badiniOption">Zakho Badini (Latin) — review pending</option>
+        </select>
+        <a class="button button-small button-outline header-cta" href="#download" data-i18n="getStarted">Get started</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="translation-note container" id="translation-note" role="status" hidden></div>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">BUSINESS, IN BETTER ORDER</span></span>
+          <h1 data-i18n="heroTitle">Run your business<br><span class="text-gradient">with clarity.</span></h1>
+          <p class="hero-lead" data-i18n="heroLead">Meet BJAR BUSINESS — practical tools to bring your everyday business operations into one clear, manageable place.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#features"><span data-i18n="exploreFeatures">Explore features</span><span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#download"><span class="play-icon" aria-hidden="true">↓</span><span data-i18n="downloadApp">Download the app</span></a>
+          </div>
+          <div class="hero-proof"><span class="proof-line"></span><span data-i18n="heroProof">Designed for Android and Windows</span></div>
+        </div>
+        <div class="product-visual" aria-label="Illustrative BJAR BUSINESS dashboard concept" data-i18n-aria="dashboardAlt" role="img">
+          <div class="visual-glow"></div>
+          <div class="dashboard-card">
+            <div class="dash-top"><div class="dash-brand"><img src="assets/brand-mark.svg" alt="" width="24" height="24"><span>BJAR BUSINESS</span></div><span class="dash-avatar">B</span></div>
+            <div class="dash-welcome"><span data-i18n="previewGreeting">Good business starts with a clear view.</span><span class="dash-date" data-i18n="previewDashLabel">BUSINESS OVERVIEW</span></div>
+            <div class="dash-summary">
+              <div class="dash-metric"><span class="metric-icon blue">▦</span><span class="metric-name" data-i18n="featureInventory">Inventory</span><strong>—</strong><small data-i18n="previewTrack">Keep records organized</small></div>
+              <div class="dash-metric"><span class="metric-icon violet">↗</span><span class="metric-name" data-i18n="featureSales">Sales</span><strong>—</strong><small data-i18n="previewSales">Review sales activity</small></div>
+            </div>
+            <div class="dash-panel"><div class="panel-heading"><span data-i18n="previewActivity">Business activity</span><span class="panel-period" data-i18n="previewPanelOverview">OVERVIEW</span></div><div class="activity-chart"><span style="--h:35%"></span><span style="--h:52%"></span><span style="--h:43%"></span><span style="--h:68%"></span><span style="--h:57%"></span><span style="--h:80%"></span><span style="--h:64%"></span><span style="--h:92%"></span><span style="--h:73%"></span><span style="--h:100%"></span><span style="--h:82%"></span><span style="--h:90%"></span></div><div class="chart-labels"><span>01</span><span>04</span><span>08</span><span>12</span></div></div>
+            <div class="dash-bottom"><span class="tiny-check">✓</span><span data-i18n="previewReady">One place for your business essentials</span><span class="dash-arrow">↗</span></div>
+          </div>
+          <div class="floating-tag"><span class="tag-spark">✦</span><span><strong data-i18n="previewTagTitle">Stay organized</strong><small data-i18n="previewTagText">Focus on what matters</small></span></div>
+          <div class="visual-caption"><span class="caption-dot"></span><span data-i18n="previewCaption">Illustrative dashboard concept</span></div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span data-i18n="heroFootnote">A practical toolkit for the day-to-day.</span><span class="hero-bottom-line"></span><span>01 — 06</span></div>
+    </section>
+
+    <section class="section feature-section" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow"><span data-i18n="featuresEyebrow">BUILT AROUND YOUR WORK</span></span><h2 data-i18n="featuresTitle">The essentials.<br><span class="text-muted">All in one place.</span></h2></div>
+          <p data-i18n="featuresLead">A connected set of business tools to help you keep track of the work that keeps your business moving.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon">▦</span><h3 data-i18n="featureInventory">Inventory management</h3><p data-i18n="descInventory">Keep product and stock records organized and easy to review.</p><span class="card-index">01</span></article>
+          <article class="feature-card"><span class="feature-icon">↗</span><h3 data-i18n="featureSales">Sales management</h3><p data-i18n="descSales">Record sales and follow the activity of your business.</p><span class="card-index">02</span></article>
+          <article class="feature-card"><span class="feature-icon">⇄</span><h3 data-i18n="featurePurchases">Purchases</h3><p data-i18n="descPurchases">Keep purchase records alongside your other business activity.</p><span class="card-index">03</span></article>
+          <article class="feature-card"><span class="feature-icon">⌂</span><h3 data-i18n="featureSuppliers">Suppliers</h3><p data-i18n="descSuppliers">Maintain supplier information in one organized place.</p><span class="card-index">04</span></article>
+          <article class="feature-card"><span class="feature-icon">◎</span><h3 data-i18n="featureCustomers">Customers</h3><p data-i18n="descCustomers">Keep customer records accessible for everyday work.</p><span class="card-index">05</span></article>
+          <article class="feature-card"><span class="feature-icon">▤</span><h3 data-i18n="featureInvoices">Invoices</h3><p data-i18n="descInvoices">Create and manage business invoices and records.</p><span class="card-index">06</span></article>
+          <article class="feature-card"><span class="feature-icon">↩</span><h3 data-i18n="featureReturns">Returns and refunds</h3><p data-i18n="descReturns">Handle return and refund records with clarity.</p><span class="card-index">07</span></article>
+          <article class="feature-card"><span class="feature-icon">▥</span><h3 data-i18n="featureReports">Business reports</h3><p data-i18n="descReports">Review business information through helpful reports.</p><span class="card-index">08</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="download">
+      <div class="container">
+        <div class="section-heading download-heading">
+          <div><span class="eyebrow"><span data-i18n="downloadEyebrow">GET BJAR BUSINESS</span></span><h2 data-i18n="downloadTitle">Your business,<br><span class="text-muted">where you need it.</span></h2></div>
+          <p data-i18n="downloadLead">Choose your platform. Official customer app download links will appear here when they are ready.</p>
+        </div>
+        <div class="platform-grid">
+          <article class="platform-card">
+            <div class="platform-head"><span class="platform-icon android-icon" aria-hidden="true">◉</span><div><h3 data-i18n="androidTitle">Android</h3><p data-i18n="androidSubtitle">For your mobile device</p></div><span class="platform-number">01</span></div>
+            <div class="download-row"><div><strong data-i18n="customerApp">Customer App</strong><small data-i18n="customerAppDesc">For day-to-day business use</small></div><a class="download-link" data-download="androidCustomer" href="#" aria-disabled="true" tabindex="-1"><span data-i18n="comingSoon">Coming Soon</span><span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="platform-card">
+            <div class="platform-head"><span class="platform-icon windows-icon" aria-hidden="true">⊞</span><div><h3 data-i18n="windowsTitle">Windows</h3><p data-i18n="windowsSubtitle">For your desktop or laptop</p></div><span class="platform-number">02</span></div>
+            <div class="download-row"><div><strong data-i18n="customerApp">Customer App</strong><small data-i18n="customerAppDesc">For day-to-day business use</small></div><a class="download-link" data-download="windowsCustomer" href="#" aria-disabled="true" tabindex="-1"><span data-i18n="comingSoon">Coming Soon</span><span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <p class="download-note"><span class="note-icon">i</span><span data-i18n="downloadNote">Only official public customer app downloads will be linked here. Private application tools and development files are not distributed on this website.</span></p>
+      </div>
+    </section>
+
+    <section class="section pro-section" id="pro">
+      <div class="container pro-wrap">
+        <div class="pro-copy"><span class="eyebrow"><span data-i18n="proEyebrow">A MORE FOCUSED EXPERIENCE</span></span><h2 data-i18n="proTitle">Make room for<br><span class="text-gradient">what matters.</span></h2><p data-i18n="proLead">BJAR BUSINESS PRO is intended to offer an upgraded experience without advertisements. Official plans and availability will be announced here when confirmed.</p><div class="pro-points"><span><span class="check-mark">✓</span><span data-i18n="proBenefit">An experience without advertisements</span></span><span><span class="check-mark">✓</span><span data-i18n="proFuture">More details to be announced</span></span></div></div>
+        <div class="pro-card"><div class="pro-card-top"><span class="pro-badge">PRO</span><span class="pro-status"><span class="status-dot"></span><span data-i18n="inPreparation">IN PREPARATION</span></span></div><div class="pro-card-mark">B<span>.</span></div><h3 data-i18n="proCardTitle">BJAR BUSINESS PRO</h3><p data-i18n="proCardDesc">An upgraded, ad-free experience.</p><div class="pro-divider"></div><div class="payment-placeholder"><span class="qr-placeholder" aria-hidden="true"><span>▦</span></span><div><strong data-i18n="fastPay">FastPay QR payment</strong><small data-i18n="paymentFuture">Official payment details will be added after verification.</small></div></div><p class="payment-coming" data-i18n="paymentComing">PRO payment is coming soon.</p></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-intro"><span class="eyebrow"><span data-i18n="aboutEyebrow">ABOUT THE PROJECT</span></span><h2 data-i18n="aboutTitle">Business tools,<br><span class="text-muted">built with purpose.</span></h2><p data-i18n="aboutLead">BJAR BUSINESS is a software project focused on bringing useful business management tools together for Android and Windows.</p></div>
+        <div class="about-details"><article><span class="about-number">01</span><div><h3 data-i18n="visionTitle">The vision</h3><p data-i18n="visionText">Make everyday business work more organized and accessible through clear, practical software.</p></div></article><article><span class="about-number">02</span><div><h3 data-i18n="ownerTitle">Owner &amp; Developer</h3><p>Bjar Sndi</p></div></article><article><span class="about-number">03</span><div><h3 data-i18n="builtForTitle">Built for</h3><p data-i18n="builtForText">Android and Windows business users.</p></div></article></div>
+      </div>
+    </section>
+
+    <section class="section support-section" id="support">
+      <div class="container support-panel"><div><span class="eyebrow"><span data-i18n="supportEyebrow">HERE TO HELP</span></span><h2 data-i18n="supportTitle">Let’s make business<br><span class="text-muted">work better.</span></h2><p data-i18n="supportLead">For questions about BJAR BUSINESS, contact details will be published here once officially configured.</p></div><div class="contact-box"><span class="contact-icon" aria-hidden="true">✉</span><strong data-i18n="contactTitle">Contact &amp; support</strong><span class="contact-status" id="contact-status" data-i18n="contactUnavailable">Official contact details are not yet configured.</span><a id="contact-link" class="button button-primary" href="#support" aria-disabled="true" tabindex="-1" hidden><span data-i18n="contactUs">Contact us</span><span aria-hidden="true">↗</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand footer-brand" href="#home"><img src="assets/brand-mark.svg" width="38" height="38" alt=""><span class="brand-copy"><strong>BJAR</strong><small>BUSINESS</small></span></a><p data-i18n="footerTagline">Clear tools for the business you’re building.</p><nav class="footer-nav" aria-label="Footer navigation" data-i18n-aria="footerNavLabel"><a href="#features" data-i18n="navFeatures">Features</a><a href="#download" data-i18n="navDownload">Download</a><a href="#about" data-i18n="navAbout">About</a><a href="#support" data-i18n="navSupport">Support</a><a href="privacy.html" data-i18n="navPrivacy">Privacy</a></nav></div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> BJAR BUSINESS. <span data-i18n="rights">All rights reserved.</span></span><span data-i18n="footerOwner">An independent project by Bjar Sndi.</span><a href="#home" class="back-top"><span data-i18n="backTop">Back to top</span> ↑</a></div>
+  </footer>
+</body>
+</html>

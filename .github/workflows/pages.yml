@@ -1,0 +1,42 @@
+name: Deploy BJAR BUSINESS website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Assemble public website files
+        env:
+          PAGES_SITE_DIR: ${{ runner.temp }}/bjar-business-site
+        run: |
+          mkdir -p "$PAGES_SITE_DIR/assets"
+          cp index.html style.css script.js config.js privacy.html 404.html robots.txt "$PAGES_SITE_DIR/"
+          cp -R assets/. "$PAGES_SITE_DIR/assets/"
+          if [ -f CNAME ]; then cp CNAME "$PAGES_SITE_DIR/"; fi
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/bjar-business-site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
